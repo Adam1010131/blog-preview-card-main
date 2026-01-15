@@ -1,0 +1,218 @@
+@font-face {
+
+  font-family: 'Figtree-ExtraBold';
+
+  src: url('../assets/fonts/static/Figtree-ExtraBold.ttf') format('truetype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+
+@font-face {
+
+  font-family: 'Figtree-Medium';
+
+  src: url('../assets/fonts/static/Figtree-Medium.ttf') format('truetype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+
+body {
+
+  /* DISPLAY & FLEX/GRID */
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+  /* BOX MODEL */
+
+    padding: 0;
+
+    margin: 0;
+
+    min-height: 100vh;
+
+  /* TYPOGRAPHY */
+
+    font-family: 'Outfit', sans-serif;
+
+    text-align: left;
+
+  /* VISUALS */
+
+    background-color: hsl(47, 88%, 63%);
+
+
+}
+
+.card {
+
+  /* BOX MODEL */
+
+    width: 320px;
+
+    height: auto;
+
+    padding: 16px;
+
+    box-sizing: border-box;
+
+  /* VISUALS */
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    border-width: 1px;
+
+    border-style: solid;
+
+    border-color: hsl(0, 0%, 42%);
+
+    box-shadow: 6px 4px 2px black;
+
+}
+
+.illustration-article {
+
+  /* BOX MODEL */
+
+    width: 100%;
+
+    height: auto;
+
+  /* VISUALS */
+
+    border-radius: 12px;
+
+}
+
+.avatar-container {
+
+  /* DISPLAY & FLEX/GRID */
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.learning {
+
+  /* DISPLAY & FLEX/GRID */
+
+    display: inline-block;
+
+  /* box model */
+
+    padding: 0.25rem 0.5rem;
+
+	/* TYPOGRAPHY */
+
+    font-family: 'Figtree-ExtraBold', sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    letter-spacing: 0px;
+
+  /* VISUALS */
+
+    background-color: hsl(47, 88%, 63%);
+
+    border-radius: 5px;
+
+}
+
+.Published {
+
+	/* TYPOGRAPHY */
+
+    font-family: 'Figtree-Medium', sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    letter-spacing: 0px;
+
+}
+
+.title {
+
+	/* TYPOGRAPHY */
+
+    font-family: 'Figtree-ExtraBold', sans-serif;
+
+    text-decoration: none;
+
+    color: black;
+
+    font-size: 21px;
+
+    line-height: 1.5;
+
+    letter-spacing: 0px;
+
+}
+
+.exp {
+
+	/* TYPOGRAPHY */
+
+    font-family: 'Figtree-Medium', sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    letter-spacing: 0px;
+
+    color: hsl(0, 0%, 42%);
+
+}
+
+.image-avatar {
+
+  /* BOX MODEL */
+
+    width: 32px;
+
+    height: 32px;
+
+}
+
+.avatar-name {
+
+  /* BOX MODEL */
+
+    margin: 0;
+
+  /* TYPOGRAPHY */
+
+    font-family: 'Figtree-ExtraBold', sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    letter-spacing: 0px;
+
+}
+
+.title:hover {
+
+	color: hsl(47, 88%, 63%);
+
+}
